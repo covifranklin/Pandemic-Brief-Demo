@@ -1,0 +1,54 @@
+[
+  {
+    "id": "frame-piot-prev-approved",
+    "editionId": "edition-2026-06-05-approved",
+    "audience": "Peter Piot / Accra Reset",
+    "bottomLine": "The outbreak is confirmed and still geographically bounded in public reporting, but the briefing should push early action on contact tracing, border coordination, and trust-building.",
+    "talkingPoints": [
+      "Official sources aligned on 10 confirmed cases and 4 deaths through 4 June.",
+      "Cross-border coordination was already notified, but confirmed spread outside Uganda was not reported.",
+      "Community behavior indicators were weak signals, not operational facts."
+    ],
+    "ask": "Use the approved brief to frame an early-response conversation around confidence, uncertainty, and practical support needs.",
+    "factSourceLineIds": ["prev-know-case-count", "prev-know-contacts", "prev-unknown-market", "prev-decide-border"]
+  },
+  {
+    "id": "frame-minister-prev-approved",
+    "editionId": "edition-2026-06-05-approved",
+    "audience": "African health minister",
+    "bottomLine": "The response is in the containment window: protect surveillance quality, public trust, and border alert verification while official counts remain bounded.",
+    "talkingPoints": [
+      "Safe burial teams, contact tracing, and coordination points are already active.",
+      "Public communication should separate suspected alerts from confirmed cases.",
+      "The biggest immediate reputational risk is overclaiming beyond official evidence."
+    ],
+    "ask": "Endorse clear daily public updates that distinguish confirmed cases, suspected alerts, and operational constraints.",
+    "factSourceLineIds": ["prev-know-case-count", "prev-changed-response", "prev-decide-border"]
+  },
+  {
+    "id": "frame-ec-prev-approved",
+    "editionId": "edition-2026-06-05-approved",
+    "audience": "European Commission president",
+    "bottomLine": "Support should be framed as rapid, practical reinforcement of an active national response, not as a signal of uncontrolled regional spread.",
+    "talkingPoints": [
+      "Official evidence supports a confirmed outbreak in Uganda, not confirmed international spread.",
+      "Early support priorities are logistics, community engagement, and regional coordination.",
+      "Traceable evidence is essential because media signals are already outpacing confirmed facts."
+    ],
+    "ask": "Prepare a readiness offer focused on logistics, public communication, and regional coordination support.",
+    "factSourceLineIds": ["prev-know-case-count", "prev-know-contacts", "prev-unknown-market", "prev-ai-evidence"]
+  },
+  {
+    "id": "frame-seminar-prev-approved",
+    "editionId": "edition-2026-06-05-approved",
+    "audience": "Research seminar",
+    "bottomLine": "The demo case shows why outbreak intelligence should treat source provenance, uncertainty, and audience reframing as first-class workflow objects.",
+    "talkingPoints": [
+      "The same case counts can support policy, operations, and research discussion only if provenance is preserved.",
+      "Low-confidence media signals are useful, but they must not be laundered into facts.",
+      "Human review is the control point between synthesis and audience-specific framing."
+    ],
+    "ask": "Use the fixture as a teaching case for evidence-backed synthesis rather than automated report generation.",
+    "factSourceLineIds": ["prev-know-case-count", "prev-unknown-market", "prev-ai-evidence"]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "review-2026-06-05-create",
+    "editionId": "edition-2026-06-05-approved",
+    "actor": "EpiIntel synthesis run",
+    "action": "create-draft",
+    "before": null,
+    "after": "Draft edition 6 created from signals through 5 June.",
+    "createdAt": "2026-06-05T18:00:00.000Z"
+  },
+  {
+    "id": "review-2026-06-05-note",
+    "editionId": "edition-2026-06-05-approved",
+    "actor": "Senior analyst",
+    "action": "add-note",
+    "before": "Border signal described as possible spread.",
+    "after": "Reworded to coordination concern; no confirmed cross-border spread.",
+    "createdAt": "2026-06-05T18:42:00.000Z"
+  },
+  {
+    "id": "review-2026-06-05-approve",
+    "editionId": "edition-2026-06-05-approved",
+    "actor": "Duty reviewer",
+    "action": "approve",
+    "before": "in-review",
+    "after": "approved",
+    "createdAt": "2026-06-05T19:10:00.000Z"
+  },
+  {
+    "id": "review-2026-06-10-create",
+    "editionId": "edition-2026-06-10-draft",
+    "actor": "EpiIntel synthesis replay",
+    "action": "create-draft",
+    "before": null,
+    "after": "Draft edition 7 created from seeded signals through 10 June.",
+    "createdAt": "2026-06-10T09:45:00.000Z"
+  },
+  {
+    "id": "review-2026-06-10-critic",
+    "editionId": "edition-2026-06-10-draft",
+    "actor": "Critic checker",
+    "action": "mark-needs-evidence",
+    "before": "The response will reach 50 cases within two weeks unless movement is restricted.",
+    "after": "Flagged unsupported number and banned forecasting phrasing.",
+    "createdAt": "2026-06-10T09:47:00.000Z"
+  }
+]

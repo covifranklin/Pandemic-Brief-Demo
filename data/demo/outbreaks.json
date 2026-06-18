@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bundibugyo-2026",
+    "disease": "Ebola virus disease",
+    "pathogen": "Bundibugyo ebolavirus",
+    "strain": "BDBV",
+    "status": "active response",
+    "geographies": [
+      {
+        "country": "Uganda",
+        "admin1": "Western Region",
+        "admin2": "Bundibugyo District"
+      },
+      {
+        "country": "Uganda",
+        "admin1": "Western Region",
+        "admin2": "Ntoroko District"
+      },
+      {
+        "country": "Democratic Republic of the Congo",
+        "admin1": "North Kivu",
+        "admin2": "Beni Territory"
+      }
+    ],
+    "firstReported": "2026-05-28T09:00:00.000Z",
+    "summary": "Seeded demo workspace for a Bundibugyo ebolavirus response centered on western Uganda, with cross-border preparedness signals from eastern DRC and regional coordination reporting."
+  }
+]

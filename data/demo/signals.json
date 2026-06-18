@@ -1,0 +1,325 @@
+[
+  {
+    "id": "sig-who-don-2026-06-03",
+    "sourceName": "WHO Disease Outbreak News",
+    "sourceTier": "official",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news",
+    "retrievedAt": "2026-06-10T08:20:00.000Z",
+    "publishedAt": "2026-06-03T12:00:00.000Z",
+    "title": "Ebola virus disease - Uganda, Bundibugyo District",
+    "rawContent": "Uganda health authorities notified WHO of a laboratory-confirmed Ebola virus disease outbreak caused by Bundibugyo ebolavirus in Bundibugyo District. As of 2 June 2026, 9 confirmed cases and 4 deaths had been reported. Initial investigations identified symptom onset in the first known case on 24 May 2026. WHO reported that 112 contacts had been listed and follow-up had begun in Bundibugyo and Ntoroko districts.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["who", "don", "case-count", "contacts", "bundibugyo"]
+  },
+  {
+    "id": "sig-who-don-2026-06-09",
+    "sourceName": "WHO Disease Outbreak News",
+    "sourceTier": "official",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news",
+    "retrievedAt": "2026-06-10T08:24:00.000Z",
+    "publishedAt": "2026-06-09T13:30:00.000Z",
+    "title": "Ebola virus disease - Uganda, update",
+    "rawContent": "As of 8 June 2026, Uganda had reported 17 confirmed cases and 6 deaths associated with the Bundibugyo ebolavirus outbreak. The Ministry of Health and partners had listed 286 contacts, of whom 241 were seen within the previous 24 hours. WHO noted that no international spread had been confirmed and that risk assessment remained high nationally and moderate regionally.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["who", "don", "case-count", "risk", "contacts"]
+  },
+  {
+    "id": "sig-who-logistics-2026-06-08",
+    "sourceName": "WHO Uganda Country Office",
+    "sourceTier": "official",
+    "url": "https://www.afro.who.int/countries/uganda",
+    "retrievedAt": "2026-06-10T08:35:00.000Z",
+    "publishedAt": "2026-06-08T16:00:00.000Z",
+    "title": "Operational support update for western Uganda Ebola response",
+    "rawContent": "WHO Uganda reported deployment of two epidemiology teams, one infection prevention and control mentor team, and emergency supplies for isolation areas in Bundibugyo. The update said sample transport times from two sub-counties exceeded 10 hours during the weekend because of heavy rains and road conditions. WHO said laboratory confirmation remained available through the Uganda Virus Research Institute.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["who", "operations", "sample-transport", "ipc"]
+  },
+  {
+    "id": "sig-moh-uganda-2026-06-04",
+    "sourceName": "Uganda Ministry of Health",
+    "sourceTier": "official",
+    "url": "https://www.health.go.ug/",
+    "retrievedAt": "2026-06-10T08:40:00.000Z",
+    "publishedAt": "2026-06-04T18:15:00.000Z",
+    "title": "Press statement on confirmed Ebola virus disease cases in Bundibugyo",
+    "rawContent": "The Ministry of Health confirmed that the outbreak was caused by Bundibugyo ebolavirus and said response teams were active in Bundibugyo General Hospital and three affected sub-counties. The Ministry reported 10 confirmed cases, 4 deaths, and 138 contacts under follow-up as of 4 June 2026. The statement said safe and dignified burial teams had been activated and asked residents to report fever, bleeding, vomiting, or unexplained death.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["ministry", "case-count", "response", "burial"]
+  },
+  {
+    "id": "sig-moh-uganda-2026-06-09",
+    "sourceName": "Uganda Ministry of Health",
+    "sourceTier": "official",
+    "url": "https://www.health.go.ug/",
+    "retrievedAt": "2026-06-10T08:43:00.000Z",
+    "publishedAt": "2026-06-09T19:00:00.000Z",
+    "title": "Ebola response situation update, western Uganda",
+    "rawContent": "The Ministry of Health reported 18 confirmed cases and 6 deaths as of 9 June 2026, with 292 contacts listed for follow-up. Officials said 87 percent of listed contacts were reached on 9 June. The update said one health worker infection had been confirmed and that the worker was receiving care at the Bundibugyo treatment unit.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["ministry", "case-count", "health-worker", "contacts"]
+  },
+  {
+    "id": "sig-africacdc-2026-06-05",
+    "sourceName": "Africa CDC Event-Based Surveillance Bulletin",
+    "sourceTier": "regional",
+    "url": "https://africacdc.org/disease-outbreak/",
+    "retrievedAt": "2026-06-10T08:48:00.000Z",
+    "publishedAt": "2026-06-05T10:00:00.000Z",
+    "title": "Regional event-based surveillance note: Ebola virus disease, Uganda",
+    "rawContent": "Africa CDC listed the Uganda Ebola virus disease event as requiring regional monitoring because Bundibugyo District borders the Democratic Republic of the Congo. The bulletin recorded 10 confirmed cases and 4 deaths, citing Uganda Ministry of Health data through 4 June. Africa CDC said cross-border coordination points had been notified at Mpondwe and Lamia.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["africa-cdc", "regional", "border", "case-count"]
+  },
+  {
+    "id": "sig-africacdc-2026-06-09",
+    "sourceName": "Africa CDC Public Health Emergency Operations Centre",
+    "sourceTier": "regional",
+    "url": "https://africacdc.org/",
+    "retrievedAt": "2026-06-10T08:50:00.000Z",
+    "publishedAt": "2026-06-09T15:00:00.000Z",
+    "title": "PHEOC coordination update on Uganda EVD event",
+    "rawContent": "Africa CDC said it had offered genomic epidemiology support, risk communication materials, and two emergency operations specialists to Uganda's response. The update said no confirmed cross-border case had been reported, but population movement between Bundibugyo, Ntoroko, and Beni required active screening and alert verification.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Ntoroko District"
+    },
+    "tags": ["africa-cdc", "genomics", "risk-communication", "border"]
+  },
+  {
+    "id": "sig-reliefweb-ocha-2026-06-06",
+    "sourceName": "ReliefWeb / OCHA",
+    "sourceTier": "field",
+    "url": "https://reliefweb.int/",
+    "retrievedAt": "2026-06-10T08:55:00.000Z",
+    "publishedAt": "2026-06-06T11:45:00.000Z",
+    "title": "Uganda: Ebola virus disease response operational snapshot",
+    "rawContent": "Humanitarian partners reported that two isolation areas were functional in Bundibugyo District, with a combined 24-bed capacity. The snapshot said ambulance referral capacity was limited to three dedicated vehicles for the affected area. Partners reported gaps in fuel, community engagement materials, and personal protective equipment for peripheral facilities.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["reliefweb", "ocha", "capacity", "logistics"]
+  },
+  {
+    "id": "sig-reliefweb-ifrc-2026-06-07",
+    "sourceName": "ReliefWeb / IFRC",
+    "sourceTier": "field",
+    "url": "https://reliefweb.int/",
+    "retrievedAt": "2026-06-10T08:57:00.000Z",
+    "publishedAt": "2026-06-07T09:30:00.000Z",
+    "title": "Uganda Red Cross scales community engagement in affected sub-counties",
+    "rawContent": "Uganda Red Cross teams reported reaching 14 villages with risk communication and community feedback activities between 4 and 7 June. Volunteers said rumours about treatment unit safety were recorded in five villages. The update said burial team referrals increased after local radio messages were broadcast in Lubwisi and Swahili.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["reliefweb", "ifrc", "risk-communication", "community-feedback"]
+  },
+  {
+    "id": "sig-reliefweb-wfp-2026-06-08",
+    "sourceName": "ReliefWeb / WFP Logistics Cluster",
+    "sourceTier": "field",
+    "url": "https://logcluster.org/",
+    "retrievedAt": "2026-06-10T09:00:00.000Z",
+    "publishedAt": "2026-06-08T14:20:00.000Z",
+    "title": "Logistics access constraints in western Uganda response corridor",
+    "rawContent": "The Logistics Cluster reported intermittent road access between Fort Portal and Bundibugyo after heavy rainfall. The note said cold-chain movement was not interrupted, but delivery times for fuel and PPE were delayed by 12 to 18 hours. Humanitarian partners requested consolidated dispatch planning for the next 72 hours.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["reliefweb", "logistics", "road-access", "ppe"]
+  },
+  {
+    "id": "sig-unicef-2026-06-08",
+    "sourceName": "UNICEF Uganda",
+    "sourceTier": "field",
+    "url": "https://www.unicef.org/uganda/",
+    "retrievedAt": "2026-06-10T09:04:00.000Z",
+    "publishedAt": "2026-06-08T12:10:00.000Z",
+    "title": "Child protection and school risk communication support in Bundibugyo",
+    "rawContent": "UNICEF reported supporting school-based risk communication in 19 schools and distributing handwashing supplies to facilities near affected communities. The update said school attendance monitoring had not identified a confirmed school transmission cluster. UNICEF said child protection actors were tracing dependents of isolated or hospitalized adults.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["unicef", "schools", "risk-communication", "child-protection"]
+  },
+  {
+    "id": "sig-gdelt-media-2026-06-05",
+    "sourceName": "GDELT-style media monitor",
+    "sourceTier": "media",
+    "url": "https://www.gdeltproject.org/",
+    "retrievedAt": "2026-06-10T09:08:00.000Z",
+    "publishedAt": "2026-06-05T07:50:00.000Z",
+    "title": "Local radio reports market attendance decline after Ebola announcement",
+    "rawContent": "A local radio item from Bundibugyo reported that market attendance in Bundibugyo town appeared lower after the Ebola announcement. Traders interviewed by the station linked the decline to fear of crowded places, but no official restriction on market activity was cited. The media item did not provide a numeric estimate of attendance change.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District",
+      "locality": "Bundibugyo town"
+    },
+    "tags": ["gdelt", "media", "community-signal", "markets"]
+  },
+  {
+    "id": "sig-gdelt-media-2026-06-06",
+    "sourceName": "GDELT-style media monitor",
+    "sourceTier": "media",
+    "url": "https://www.gdeltproject.org/",
+    "retrievedAt": "2026-06-10T09:10:00.000Z",
+    "publishedAt": "2026-06-06T18:40:00.000Z",
+    "title": "Regional press mentions suspected illness near border trading post",
+    "rawContent": "A regional press report described two suspected Ebola alerts near the Lamia border trading post. The article said district health officials had collected samples and were awaiting laboratory results. The report did not state that either alert was a confirmed case.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District",
+      "locality": "Lamia"
+    },
+    "tags": ["gdelt", "media", "suspected-alert", "border"]
+  },
+  {
+    "id": "sig-gdelt-media-2026-06-08",
+    "sourceName": "GDELT-style media monitor",
+    "sourceTier": "media",
+    "url": "https://www.gdeltproject.org/",
+    "retrievedAt": "2026-06-10T09:12:00.000Z",
+    "publishedAt": "2026-06-08T06:15:00.000Z",
+    "title": "Social media cluster alleges treatment unit avoidance",
+    "rawContent": "A monitored social media cluster alleged that some symptomatic people were avoiding the treatment unit because of fear of isolation. The claims were repeated by several local accounts but were not corroborated by official line-list data. Community engagement teams were reportedly collecting feedback in the affected sub-counties.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["gdelt", "social-media", "rumour", "care-seeking"]
+  },
+  {
+    "id": "sig-gdelt-media-2026-06-09",
+    "sourceName": "GDELT-style media monitor",
+    "sourceTier": "media",
+    "url": "https://www.gdeltproject.org/",
+    "retrievedAt": "2026-06-10T09:14:00.000Z",
+    "publishedAt": "2026-06-09T08:25:00.000Z",
+    "title": "Beni civil society group asks for border screening clarity",
+    "rawContent": "A civil society statement from Beni called for clearer information on screening measures for travelers from western Uganda. The statement said no confirmed Ebola case had been announced in Beni, but local leaders wanted alert channels and referral protocols shared publicly. The item reflects preparedness concern rather than confirmed spread.",
+    "geography": {
+      "country": "Democratic Republic of the Congo",
+      "admin1": "North Kivu",
+      "admin2": "Beni Territory"
+    },
+    "tags": ["gdelt", "media", "border", "preparedness"]
+  },
+  {
+    "id": "sig-border-health-2026-06-07",
+    "sourceName": "Uganda Port Health Services",
+    "sourceTier": "official",
+    "url": "https://www.health.go.ug/",
+    "retrievedAt": "2026-06-10T09:18:00.000Z",
+    "publishedAt": "2026-06-07T17:00:00.000Z",
+    "title": "Port health screening note for Mpondwe and Lamia points of entry",
+    "rawContent": "Port Health Services reported screening at Mpondwe and Lamia points of entry after the Bundibugyo Ebola announcement. The note said 3,420 travelers were screened between 5 and 7 June, with 11 alerts referred for secondary assessment. No traveler had tested positive for Ebola virus disease during that period.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Kasese District",
+      "locality": "Mpondwe"
+    },
+    "tags": ["port-health", "screening", "border", "alerts"]
+  },
+  {
+    "id": "sig-lab-uvri-2026-06-06",
+    "sourceName": "Uganda Virus Research Institute",
+    "sourceTier": "official",
+    "url": "https://uvri.go.ug/",
+    "retrievedAt": "2026-06-10T09:20:00.000Z",
+    "publishedAt": "2026-06-06T15:30:00.000Z",
+    "title": "Laboratory note on Bundibugyo ebolavirus confirmation",
+    "rawContent": "The Uganda Virus Research Institute said RT-PCR testing confirmed Bundibugyo ebolavirus in initial specimens from Bundibugyo District. UVRI reported that negative results had been returned for 23 suspected case specimens collected through 6 June. Sequencing was initiated, but no public genome consensus sequence had been released at the time of the note.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Central Region",
+      "admin2": "Wakiso District"
+    },
+    "tags": ["laboratory", "uvri", "rt-pcr", "sequencing"]
+  },
+  {
+    "id": "sig-preprint-2026-06-09",
+    "sourceName": "medRxiv-style preprint monitor",
+    "sourceTier": "unreviewed",
+    "url": "https://www.medrxiv.org/",
+    "retrievedAt": "2026-06-10T09:25:00.000Z",
+    "publishedAt": "2026-06-09T22:00:00.000Z",
+    "title": "Unreviewed modelling note on early Bundibugyo ebolavirus response indicators",
+    "rawContent": "A preprint modelling note estimated a median reproduction number of 1.2 using incomplete early case dates from public reports. The authors warned that the estimate was unstable because onset dates were missing for several cases and reporting delays were likely. The note said projections should not be used for operational planning without updated line-list data.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["preprint", "unreviewed", "modelling", "reproduction-number"]
+  },
+  {
+    "id": "sig-msf-2026-06-09",
+    "sourceName": "MSF operational note",
+    "sourceTier": "field",
+    "url": "https://www.msf.org/",
+    "retrievedAt": "2026-06-10T09:28:00.000Z",
+    "publishedAt": "2026-06-09T13:10:00.000Z",
+    "title": "Clinical support and triage observations from Bundibugyo",
+    "rawContent": "MSF reported supporting triage flow and infection prevention mentoring at the Bundibugyo treatment unit. The note said clinical teams had not reported a shortage of core supportive-care medicines, but oxygen concentrator redundancy remained limited. MSF said referral delays could become clinically important if heavy rains continue.",
+    "geography": {
+      "country": "Uganda",
+      "admin1": "Western Region",
+      "admin2": "Bundibugyo District"
+    },
+    "tags": ["msf", "clinical-care", "ipc", "referral"]
+  },
+  {
+    "id": "sig-drc-health-zone-2026-06-09",
+    "sourceName": "North Kivu Provincial Health Division",
+    "sourceTier": "regional",
+    "url": "https://www.sante.gouv.cd/",
+    "retrievedAt": "2026-06-10T09:31:00.000Z",
+    "publishedAt": "2026-06-09T17:45:00.000Z",
+    "title": "Preparedness notice for health zones bordering western Uganda",
+    "rawContent": "North Kivu provincial health authorities said alert verification teams in Beni and Butembo had been reminded of Ebola case definitions. The notice said no confirmed Bundibugyo ebolavirus case had been reported in North Kivu. Authorities requested immediate notification of unexplained death clusters or hemorrhagic fever alerts.",
+    "geography": {
+      "country": "Democratic Republic of the Congo",
+      "admin1": "North Kivu",
+      "admin2": "Beni Territory"
+    },
+    "tags": ["drc", "preparedness", "border", "alerts"]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": false,
+    "emitDeclarationOnly": false,
+    "incremental": false,
+    "ignoreDeprecations": "6.0",
+    "isolatedModules": false,
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": ".test-dist",
+    "types": ["node"],
+    "verbatimModuleSyntax": false
+  },
+  "include": [
+    "src/lib/epiintel/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".next",
+    "src/lib/epiintel/ai/server.ts"
+  ]
+}

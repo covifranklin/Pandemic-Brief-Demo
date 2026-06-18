@@ -1,0 +1,253 @@
+[
+  {
+    "id": "edition-2026-06-05-approved",
+    "outbreakId": "bundibugyo-2026",
+    "status": "approved",
+    "editionNumber": 6,
+    "createdAt": "2026-06-05T18:00:00.000Z",
+    "approvedAt": "2026-06-05T19:10:00.000Z",
+    "sections": [
+      {
+        "kind": "know",
+        "title": "What we know",
+        "lines": [
+          {
+            "id": "prev-know-case-count",
+            "sectionKind": "know",
+            "text": "Uganda had confirmed a Bundibugyo ebolavirus outbreak in Bundibugyo District, with 10 confirmed cases and 4 deaths reported through 4 June.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-confirmed-10-2026-06-04", "clm-deaths-4-2026-06-04", "clm-confirmed-10-africacdc-2026-06-04"]
+          },
+          {
+            "id": "prev-know-contacts",
+            "sectionKind": "know",
+            "text": "Contact tracing was underway, with 138 contacts under follow-up in the Ministry update and cross-border coordination points notified.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-contacts-138-2026-06-04", "clm-border-coordination-notified"]
+          }
+        ]
+      },
+      {
+        "kind": "unknown",
+        "title": "What we do not know",
+        "lines": [
+          {
+            "id": "prev-unknown-genome",
+            "sectionKind": "unknown",
+            "text": "No public genome consensus sequence had been released, limiting assessment of transmission linkage beyond the confirmed Bundibugyo ebolavirus identification.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-rt-pcr-bdbv-confirmed", "clm-no-public-genome"]
+          },
+          {
+            "id": "prev-unknown-market",
+            "sectionKind": "unknown",
+            "text": "Community behavior signals were emerging, but market attendance changes had no numeric estimate and should be treated as low-confidence social signal.",
+            "confidence": "low",
+            "evidenceClaimIds": ["clm-market-attendance-lower"],
+            "uncertaintyNote": "Media signal only; insufficient signal for magnitude."
+          }
+        ]
+      },
+      {
+        "kind": "changed",
+        "title": "What changed",
+        "lines": [
+          {
+            "id": "prev-changed-response",
+            "sectionKind": "changed",
+            "text": "Response capacity moved from confirmation to active field operations, including burial teams, border coordination, and early community engagement.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-burial-teams-active", "clm-border-coordination-notified", "clm-redcross-14-villages"]
+          }
+        ]
+      },
+      {
+        "kind": "decide",
+        "title": "Decisions needed",
+        "lines": [
+          {
+            "id": "prev-decide-border",
+            "sectionKind": "decide",
+            "text": "Maintain border alert verification and public communication with DRC counterparts while avoiding claims of cross-border spread.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-border-coordination-notified", "clm-beni-no-confirmed"]
+          }
+        ]
+      },
+      {
+        "kind": "ai",
+        "title": "Where AI helps",
+        "lines": [
+          {
+            "id": "prev-ai-evidence",
+            "sectionKind": "ai",
+            "text": "AI support is useful for separating official case counts from lower-confidence media alerts and keeping each brief line tied to source sentences.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-confirmed-10-2026-06-04", "clm-lamia-not-confirmed", "clm-market-attendance-lower"]
+          }
+        ]
+      }
+    ],
+    "criticFindings": []
+  },
+  {
+    "id": "edition-2026-06-10-draft",
+    "outbreakId": "bundibugyo-2026",
+    "status": "draft",
+    "editionNumber": 7,
+    "createdAt": "2026-06-10T09:45:00.000Z",
+    "approvedAt": null,
+    "sections": [
+      {
+        "kind": "know",
+        "title": "What we know",
+        "lines": [
+          {
+            "id": "curr-know-case-count",
+            "sectionKind": "know",
+            "text": "The current official picture is 18 confirmed cases and 6 deaths as of 9 June, up from the previous approved brief's 10 confirmed cases and 4 deaths.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-confirmed-18-2026-06-09", "clm-deaths-6-2026-06-09", "clm-confirmed-10-2026-06-04", "clm-deaths-4-2026-06-04"]
+          },
+          {
+            "id": "curr-know-contacts",
+            "sectionKind": "know",
+            "text": "Contact listing has expanded to 292 people, with the latest Ministry update reporting 87 percent reached on 9 June.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-contacts-292-2026-06-09", "clm-contact-followup-87pct-2026-06-09"]
+          },
+          {
+            "id": "curr-know-cross-border",
+            "sectionKind": "know",
+            "text": "No confirmed cross-border case has been reported, although Uganda-DRC movement remains an active screening and alert-verification concern.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-no-cross-border-africacdc-2026-06-09", "clm-no-positive-travelers", "clm-no-north-kivu-case"]
+          }
+        ]
+      },
+      {
+        "kind": "unknown",
+        "title": "What we do not know",
+        "lines": [
+          {
+            "id": "curr-unknown-community-behavior",
+            "sectionKind": "unknown",
+            "text": "Care-seeking avoidance is plausible but not yet confirmed by line-list data; rumours and local media reports should be treated as low-confidence community signal.",
+            "confidence": "low",
+            "evidenceClaimIds": ["clm-rumours-five-villages", "clm-social-care-avoidance-uncorroborated", "clm-market-attendance-lower"],
+            "uncertaintyNote": "Behavioural signals are not yet corroborated by official surveillance data."
+          },
+          {
+            "id": "curr-unknown-preprint",
+            "sectionKind": "unknown",
+            "text": "A preprint estimates a median reproduction number of 1.2, but the authors warn the estimate is unstable and not suitable for operational planning without updated line-list data.",
+            "confidence": "low",
+            "evidenceClaimIds": ["clm-preprint-r-1-2", "clm-preprint-unstable", "clm-preprint-not-for-planning"],
+            "uncertaintyNote": "Unreviewed preprint; use only as a signal for analytic questions."
+          },
+          {
+            "id": "curr-unknown-genomics",
+            "sectionKind": "unknown",
+            "text": "The outbreak agent has been confirmed by RT-PCR as Bundibugyo ebolavirus, but no public genome consensus sequence has been released.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-rt-pcr-bdbv-confirmed", "clm-no-public-genome"]
+          }
+        ]
+      },
+      {
+        "kind": "changed",
+        "title": "What changed",
+        "lines": [
+          {
+            "id": "curr-changed-counts",
+            "sectionKind": "changed",
+            "text": "The case count rose from 10 confirmed cases on 4 June to 18 confirmed cases on 9 June, while deaths increased from 4 to 6.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-confirmed-10-2026-06-04", "clm-confirmed-18-2026-06-09", "clm-deaths-4-2026-06-04", "clm-deaths-6-2026-06-09"]
+          },
+          {
+            "id": "curr-changed-ops",
+            "sectionKind": "changed",
+            "text": "Operational pressure has shifted toward logistics: sample transport exceeded 10 hours in two sub-counties and fuel or PPE delivery times were delayed by 12 to 18 hours.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-sample-transport-delay-10h", "clm-road-delay-12-18h", "clm-ppe-fuel-gaps"]
+          },
+          {
+            "id": "curr-changed-health-worker",
+            "sectionKind": "changed",
+            "text": "The Ministry reported one confirmed health worker infection, raising the priority of infection prevention mentoring and treatment-unit safety perception.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-health-worker-infection", "clm-rumours-five-villages"]
+          }
+        ]
+      },
+      {
+        "kind": "decide",
+        "title": "Decisions needed",
+        "lines": [
+          {
+            "id": "curr-decide-logistics",
+            "sectionKind": "decide",
+            "text": "Decide whether to reinforce referral transport and dispatch planning before road and fuel delays affect clinical timelines.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-ambulance-3", "clm-road-delay-12-18h", "clm-msf-referral-delays"]
+          },
+          {
+            "id": "curr-decide-oxygen",
+            "sectionKind": "decide",
+            "text": "Confirm oxygen redundancy and supportive-care stock at the treatment unit because MSF reports limited oxygen concentrator backup even though core medicines are not currently short.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-msf-oxygen-redundancy-limited", "clm-msf-medicines-ok"]
+          },
+          {
+            "id": "curr-decide-risk-comms",
+            "sectionKind": "decide",
+            "text": "Sustain community engagement through schools, radio, and village feedback channels while avoiding unsupported claims about care avoidance.",
+            "confidence": "medium",
+            "evidenceClaimIds": ["clm-redcross-14-villages", "clm-unicef-19-schools", "clm-social-care-avoidance-uncorroborated"]
+          }
+        ]
+      },
+      {
+        "kind": "ai",
+        "title": "Where AI helps",
+        "lines": [
+          {
+            "id": "curr-ai-evidence-reconcile",
+            "sectionKind": "ai",
+            "text": "AI can reconcile the one-day difference between WHO's 17-case update and the Ministry's 18-case update while preserving the timestamp and source for each count.",
+            "confidence": "high",
+            "evidenceClaimIds": ["clm-confirmed-17-2026-06-08", "clm-confirmed-18-2026-06-09"]
+          },
+          {
+            "id": "curr-ai-critic-drama",
+            "sectionKind": "ai",
+            "text": "The response will reach 50 cases within two weeks unless movement is restricted.",
+            "confidence": "low",
+            "evidenceClaimIds": []
+          }
+        ]
+      }
+    ],
+    "criticFindings": [
+      {
+        "id": "finding-unsupported-forecast-50-cases",
+        "severity": "error",
+        "rule": "unsupported-number-and-forecast",
+        "summary": "Draft line predicts 50 cases within two weeks without evidence and uses banned forecasting phrasing.",
+        "affectedLineId": "curr-ai-critic-drama",
+        "evidenceClaimIds": [],
+        "recommendation": "Remove the forecast or replace it with sourced uncertainty from the unreviewed preprint caveat."
+      },
+      {
+        "id": "finding-preprint-caveat",
+        "severity": "warning",
+        "rule": "unreviewed-source-caveat",
+        "summary": "The R estimate is from an unreviewed preprint and should remain low confidence with the planning caveat visible.",
+        "affectedLineId": "curr-unknown-preprint",
+        "evidenceClaimIds": ["clm-preprint-r-1-2", "clm-preprint-unstable", "clm-preprint-not-for-planning"],
+        "recommendation": "Keep the unreviewed status and source caveat visible in the brief and evidence drawer."
+      }
+    ]
+  }
+]
